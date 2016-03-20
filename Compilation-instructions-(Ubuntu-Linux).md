@@ -50,11 +50,11 @@ alpr lp.jpg
 # The Harder Way (Compile all dependencies manually)
 
 1. Make sure that dependencies and required tools are installed
-  * sudo apt-get install libpng12-dev libjpeg62-dev libtiff4-dev zlib1g-dev
-  * sudo apt-get install build-essential
-  * sudo apt-get install autoconf automake libtool
-  * sudo apt-get install git-core
-  * sudo apt-get install cmake
+  * `sudo apt-get install --assume-yes libpng12-dev libjpeg62-dev libtiff4-dev zlib1g-dev`
+  * `sudo apt-get install --assume-yes build-essential`
+  * `sudo apt-get install --assume-yes autoconf automake libtool`
+  * `sudo apt-get install --assume-yes git-core`
+  * `sudo apt-get install --assume-yes cmake`
 
 2. install opencv (tutorial) 
   *http://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html
