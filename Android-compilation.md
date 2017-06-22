@@ -1,5 +1,15 @@
 This is a guide to compile the library for android contributed by Jérémy VIENNE:
 
+EDIT: Experimental script for compiling available there:
+[Compilation script](https://gist.github.com/jav974/072425f14927e6ca2c7a4439d8ac5457)
+
+Just invoke it like any usual script after setting the path to Android SDK and Android NDK (the 2 first export of the file). Tested on ubuntu 17.04 64bit.
+
+It should compile openalpr for these architectures:
+armeabi, armeabi-v7a, x86, x86_64
+
+Please try it and let me know. Tutorial below is outdated and not working anymore.
+
 Tutorial for compiling OpenALPR for Android devices
 
 [Step 0]
