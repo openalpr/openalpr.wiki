@@ -20,13 +20,13 @@ armeabi, armeabi-v7a, armeabi-v7a with NEON, arm64-v8a, mips, mips64, x86, x86_6
 
 Output libraries are located in project submodules. For example:
 
-openalpr/android-build/{arch}/openalpr/libopenalpr.so and libopenalpr-static.a
-openalpr/android-build/{arch}/openalpr/simpleini/libsimpleini.a
-openalpr/android-build/{arch}/openalpr/support/libsupport.a
-openalpr/android-build/{arch}/openalpr/video/libvideo.a
-openalpr/android-build/{arch}/openalpr/bindings/go/libopenalprgo.so
-openalpr/android-build/{arch}/openalpr/bindings/java/libopenalprjni.so
-openalpr/android-build/{arch}/openalpr/bindings/python/libopenalprpy.so
+* openalpr/android-build/{arch}/openalpr/libopenalpr.so and libopenalpr-static.a
+* openalpr/android-build/{arch}/openalpr/simpleini/libsimpleini.a
+* openalpr/android-build/{arch}/openalpr/support/libsupport.a
+* openalpr/android-build/{arch}/openalpr/video/libvideo.a
+* openalpr/android-build/{arch}/openalpr/bindings/go/libopenalprgo.so
+* openalpr/android-build/{arch}/openalpr/bindings/java/libopenalprjni.so
+* openalpr/android-build/{arch}/openalpr/bindings/python/libopenalprpy.so
 
 Please try it and let me know.
 
