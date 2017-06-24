@@ -55,6 +55,7 @@ alpr lp.jpg
 
 2. install opencv (tutorial) 
   *http://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html
+　*<font color="compile with -DWITH_CUDA=ON"></font>
 3. download and install leptonica and tesseract-ocr
   * tesseract-ocr requires leptonica and at least one language package.  
   * http://www.leptonica.org/source/leptonica-1.70.tar.gz
