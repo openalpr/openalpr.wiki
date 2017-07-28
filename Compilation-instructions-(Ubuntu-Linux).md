@@ -59,12 +59,13 @@ alpr lp.jpg
 3. download and install leptonica and tesseract-ocr
   * tesseract-ocr requires leptonica and at least one language package.  
   * http://www.leptonica.org/source/leptonica-1.70.tar.gz
-  * https://tesseract-ocr.googlecode.com/files/tesseract-ocr-3.02.02.tar.gz
-  * https://tesseract-ocr.googlecode.com/files/tesseract-ocr-3.02.eng.tar.gz
+  * https://github.com/tesseract-ocr/tesseract/archive/3.05.01.tar.gz
+  * https://sourceforge.net/projects/tesseract-ocr-alt/files/tesseract-ocr-3.02.eng.tar.gz
+
   * move the downloaded tarballs to some directory. I will assume that they are located at /usr/local/src/openalpr/. 
  
 4. unpack the tarballs: 
-  * tar xf /usr/local/src/openalpr/tesseract-ocr-3.02.02.tar.gz 
+  * tar xf /usr/local/src/openalpr/tesseract-ocr-3.05.01.tar.gz 
   * tar xf /usr/local/src/openalpr/tesseract-ocr-3.02.02.eng.tar.gz
   * tar xf /usr/local/src/openalpr/leptonica-1.70.tar.gz
  
