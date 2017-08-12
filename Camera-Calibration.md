@@ -1,4 +1,4 @@
-Calibrating your camera improves detection accuracy in cases where vehicle plates are captured at a steep angle.  For example, the the plate below is captured at 40+ degree horizontal angle, and will normally not be recognized as a license plate.  
+Calibrating your camera improves detection accuracy in cases where vehicle plates are captured at a steep angle.  For example, the plate below is captured at 40+ degree horizontal angle, and will normally not be recognized as a license plate.  
 
 ![](http://doc.openalpr.com/_images/configuration_calibration_before.jpg)
 
@@ -15,7 +15,7 @@ You can also right-click and drag to move the image within the frame.  Because w
 
 ![](http://doc.openalpr.com/_images/configuration_calibration_tool.jpg)
 
-Once you're satisified with the parameters you've chosen, press the 'o' key.  This produces a line of configuration in the terminal that can be copied directly into openalpr.conf as the "prewarp" config.  This will apply the camera calibration settings against each image before it is used for plate recognition.
+Once you're satisfied with the parameters you've chosen, press the 'o' key.  This produces a line of configuration in the terminal that can be copied directly into openalpr.conf as the "prewarp" config.  This will apply the camera calibration settings against each image before it is used for plate recognition.
 
 Now test the new settings on a few images from this camera to make sure that the new calibration improves accuracy.
 
