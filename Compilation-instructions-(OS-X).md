@@ -39,8 +39,13 @@ make
 # Install the binaries/libraries to your local system (prefix is /usr/local)
 sudo make install
 
-# cd ..
-# cp alpr alprd /usr/local/bin
+# Copy alpr 
+cd ..
+cp alpr alprd /usr/local/bin
+
+# copy runtime_data
+mkdir /usr/local/share/openalpr
+cp -r ../../runtime_data /usr/local/share/openalpr/
 
 # Test the library
 wget http://i.imgur.com/pjukRD0.jpg -O lp.jpg
