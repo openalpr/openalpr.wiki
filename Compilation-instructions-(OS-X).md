@@ -16,7 +16,7 @@ brew install openalpr
 brew install --HEAD openalpr
 ```
 
-## Build the package
+## Build the package (Instructions for compiling on OS X, tested on OS X 10.12.5. macOS Sierra)
 
 ```
 $ brew install tesseract opencv log4cplus
@@ -38,6 +38,9 @@ make
 
 # Install the binaries/libraries to your local system (prefix is /usr/local)
 sudo make install
+
+# cd ..
+# cp alpr alprd /usr/local/bin
 
 # Test the library
 wget http://i.imgur.com/pjukRD0.jpg -O lp.jpg
