@@ -19,6 +19,8 @@ brew install --HEAD openalpr
 ## Build the package
 
 ```
+$ brew install tesseract opencv log4cplus
+
 # Clone the latest code from GitHub
 git clone https://github.com/openalpr/openalpr.git
 
@@ -29,7 +31,7 @@ cd build
 
 # setup the compile environment
 # add flag : CMAKE_MACOSX_RPATH 
-cmake .. -DCMAKE_INSTALL_PREFIX:PATH=/usr -DCMAKE_INSTALL_SYSCONFDIR:PATH=/etc -DCMAKE_MACOSX_RPATH=true
+cmake .. -DCMAKE_INSTALL_PREFIX:PATH=/usr/local -DCMAKE_INSTALL_SYSCONFDIR:PATH=/etc -DCMAKE_MACOSX_RPATH=true
 
 # compile the library
 make
