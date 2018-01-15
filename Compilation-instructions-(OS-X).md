@@ -7,7 +7,7 @@ Instructions for compiling on OS X, tested on OS X 10.9.5 (Mavericks).
 Using Homebrew:
 
 ```sh
-brew tap homebrew/science
+brew tap brewsci/science
 
 # openalpr v2.2.0 (https://github.com/Homebrew/homebrew-science/pull/3073)
 brew install openalpr
