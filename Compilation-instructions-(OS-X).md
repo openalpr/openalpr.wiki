@@ -40,7 +40,6 @@ make
 sudo make install
 
 # Copy alpr 
-cd ..
 cp alpr alprd /usr/local/bin
 
 # copy runtime_data
