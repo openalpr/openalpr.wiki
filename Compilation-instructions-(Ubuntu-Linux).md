@@ -98,6 +98,8 @@ alpr lp.jpg
 Note: For Tesseract 3.03 the source files can be downloaded from the main svn branch or https://drive.google.com/folderview?id=0B7l10Bj_LprhQnpSRkpGMGV2eE0&usp=sharing#list. 
 
 
+## A README to real-time license plate detection with OpenALPR, OpenCV and Python
+
 There are many things which could go possibly wrong if we slightly move in a different direction while installing this package. Follow these instructions for Ubuntu machines to scale this package for real-time detection with OpenCV and Python. (Mac `HomeBrew` is broken too but above the scope of this answer)
 
 1. Start from a clean state, remove every apt-package you've installed for `openaplr` if you've already messed it up. Remove the python binding, if you've set up that too. 
