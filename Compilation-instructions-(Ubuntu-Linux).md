@@ -96,3 +96,31 @@ alpr lp.jpg
   * make
 
 Note: For Tesseract 3.03 the source files can be downloaded from the main svn branch or https://drive.google.com/folderview?id=0B7l10Bj_LprhQnpSRkpGMGV2eE0&usp=sharing#list. 
+
+
+There are many things which could go possibly wrong if we slightly move in a different direction while installing this package. Follow these instructions for Ubuntu machines to scale this package for real-time detection with OpenCV and Python. (Mac `HomeBrew` is broken too but above the scope of this answer)
+
+1. Start from a clean state, remove every apt-package you've installed for `openaplr` if you've already messed it up. Remove the python binding, if you've set up that too. 
+```
+apt list --installed | grep alpr
+sudo apt-get purge libopenalpr
+sudo rm -rf /usr/local/lib/python3.5/dist-packages/openalpr*
+```
+
+2.  Follow the official instructions for installing the package on an Ubuntu machine [here](https://github.com/openalpr/openalpr/wiki/Compilation-instructions-(Ubuntu-Linux)). Now, this is the catch. Don't follow `The Easiest Way` described. Follow the `The Easy Way (Ubuntu 14.04+)`. Because, the version which `The Easiest Way` provides is an older one, which doesn't support `recognize_ndarray` functionality for python bindings. 
+
+3. Once you've completed the steps, go to the git repo you've cloned to your machine during the above installation and install the python bindings. `runtime_data` folder is also available in this repo, which will be helpful for next step.
+
+```
+cd openalpr/src/bindings/python/
+sudo python3 setup.py install
+```
+4. While declaring the `Alpr` object in the [script](https://github.com/openalpr/openalpr/wiki/Integrating-OpenALPR), what they actually meant by 
+```
+alpr = Alpr("us", "/path/to/openalpr.conf", "/path/to/runtime_data")
+```
+is  
+
+```alpr = Alpr("us", "/etc/openalpr/openalpr.conf", "openalpr/runtime_data/")```
+
+5. Now you're all set to grab a video or webcam using `cv2.VideoCapture()`, feed each frame to `alpr.recognize_ndarray()` and life is good 💯 
