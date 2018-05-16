@@ -50,3 +50,6 @@ cp -r ../../runtime_data /usr/local/share/openalpr/
 wget http://i.imgur.com/pjukRD0.jpg -O lp.jpg
 alpr lp.jpg
 ```
+
+**NOTICE:**
+Please refer to [this issue](https://github.com/openalpr/openalpr/issues/658) if you can't compile.
