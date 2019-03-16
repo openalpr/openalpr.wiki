@@ -19,7 +19,7 @@ brew install --HEAD openalpr
 ## Build the package (Instructions for compiling on OS X, tested on OS X 10.12.5. macOS Sierra)
 
 ```
-$ brew install tesseract opencv log4cplus
+brew install tesseract opencv log4cplus
 
 # Clone the latest code from GitHub
 git clone https://github.com/openalpr/openalpr.git
