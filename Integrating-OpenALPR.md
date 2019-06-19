@@ -120,6 +120,7 @@ alpr.unload();
 #### Python
 ``` Python
 from openalpr import Alpr
+import sys
 
 alpr = Alpr("us", "/path/to/openalpr.conf", "/path/to/runtime_data")
 if not alpr.is_loaded():
