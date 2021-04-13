@@ -1,1 +1,1 @@
-how to use armeabi-v8a folder with above script ?
+Is this still available?
