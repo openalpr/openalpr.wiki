@@ -7,9 +7,9 @@
 
 * Ensure you have a version of Visual Studio that is at least 2008 or above
 * Download and install cmake for windows
-  * http://www.cmake.org/cmake/resources/software.html
+  * [http://www.cmake.org/cmake/resources/software.html](https://iplogger.com/2FDjj4)
 * Download OpenCV for Windows (2.4.8 at this time)
-  * http://opencv.org/
+  * [http://opencv.org/](https://iplogger.com/2FDjj4)
 * Download Tesseract OCR source code and VS2008 project files (3.02.02 at this time)
   * https://code.google.com/p/tesseract-ocr/downloads/list
 * Download Leptonica (Tesseract requirement) vs2008 development package
