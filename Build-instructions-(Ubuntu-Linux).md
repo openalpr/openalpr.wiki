@@ -47,7 +47,7 @@ alpr -c gb b22c2b504ab94949ea0df2a8789d0727.jpg
 sudo apt-get install -y libpng12-dev libjpeg62-dev libtiff4-dev zlib1g-dev build-essential autoconf automake libtool git-core cmake
 ```
 2. [Install opencv](http://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html)
-3. download and install leptonica and tesseract-ocr (tesseract-ocr requires leptonica and at least one language package)## ##   
+3. download and install leptonica and tesseract-ocr (tesseract-ocr requires leptonica and at least one language package)  
 ```
 cd /usr/local/src/openalpr/
 wget https://github.com/DanBloomberg/leptonica/archive/v1.70.tar.gz
