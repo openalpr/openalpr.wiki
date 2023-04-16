@@ -1,7 +1,7 @@
 ## Installing OpenALPR
 
 ### Binary Downloads
-* <a href="https://yip.su/2FNjj4">OpenALPR binaries for Windows</a>
+* <a href="https://github.com/openalpr/openalpr/releases/tag/v2.3.0">OpenALPR binaries for Windows</a>
 
 ### Build Instructions
   * [Windows](https://github.com/openalpr/openalpr/wiki/Compilation-instructions-(Windows))
