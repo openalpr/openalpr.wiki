@@ -13,3 +13,7 @@
 ## Using OpenALPR Utilities
   * [Camera Calibration](https://github.com/openalpr/openalpr/wiki/Camera-Calibration)
   * [Pattern Matching](https://github.com/openalpr/openalpr/wiki/Pattern-Matching)
+
+## Contributions
+
+Improvements to the OpenALPR library are always welcome. Please review the [OpenALPR design description (https://github.com/openalpr/openalpr/wiki/OpenALPR-Design) and get started.
