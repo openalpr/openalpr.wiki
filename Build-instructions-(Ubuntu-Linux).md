@@ -1,26 +1,12 @@
-# The Easiest Way
-## (Ubuntu 16.04)
+# Build OpenALPR
 
-    sudo apt-get update && sudo apt-get install -y openalpr openalpr-daemon openalpr-utils libopenalpr-dev
+```bash
 
-Test the library
-
-    wget http://plates.openalpr.com/ea7the.jpg
-    alpr -c us ea7the.jpg
-
-    wget http://plates.openalpr.com/h786poj.jpg
-    alpr -c eu h786poj.jpg
-
-# The Easy Way
-## (Ubuntu 14.04+)
-
-``` bash
 # Install prerequisites
-sudo apt-get install libopencv-dev libtesseract-dev git cmake build-essential libleptonica-dev
-sudo apt-get install liblog4cplus-dev libcurl3-dev
+sudo apt install -y libopencv-dev libtesseract-dev git cmake build-essential libleptonica-dev liblog4cplus-dev libcurl3-dev
 
 # If using the daemon, install beanstalkd
-sudo apt-get install beanstalkd
+sudo apt install beanstalkd
 
 # Clone the latest code from GitHub
 git clone https://github.com/openalpr/openalpr.git
@@ -38,13 +24,23 @@ make
 
 # Install the binaries/libraries to your local system (prefix is /usr)
 sudo make install
+```
+## Test
+```
+# US Plate
+wget http://plates.openalpr.com/ea7the.jpg
+alpr -c us ea7the.jpg
 
-# Test the library
-wget http://plates.openalpr.com/h786poj.jpg -O lp.jpg
-alpr lp.jpg
+# EU Plate
+wget http://plates.openalpr.com/h786poj.jpg
+alpr -c eu h786poj.jpg
+
+# GB Plate
+wget https://images.cdn.circlesix.co/image/1/640/0/uploads/posts/2021/07/b22c2b504ab94949ea0df2a8789d0727.jpg
+alpr -c gb b22c2b504ab94949ea0df2a8789d0727.jpg
 ```
 
-# The Harder Way (Compile all dependencies manually)
+# Compile all dependencies manually
 
 1. Make sure that dependencies and required tools are installed
   * `sudo apt-get install --assume-yes libpng12-dev libjpeg62-dev libtiff4-dev zlib1g-dev`
