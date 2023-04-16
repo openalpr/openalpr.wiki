@@ -11,4 +11,4 @@
   * [OS X](https://github.com/openalpr/openalpr/wiki/Compilation-instructions-(OS-X))
 
 ## Using OpenALPR Utilities
-  * [Camera Calibration](/wiki/Camera-Calibration)
+  * [Camera Calibration](https://github.com/openalpr/openalpr/wiki/Camera-Calibration)
