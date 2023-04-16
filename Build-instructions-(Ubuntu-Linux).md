@@ -1,28 +1,28 @@
 # Build OpenALPR
-
-```bash
-
-# Install prerequisites
+1. Install prerequisites
+```
 sudo apt install -y libopencv-dev libtesseract-dev git cmake build-essential libleptonica-dev liblog4cplus-dev libcurl3-dev
-
-# If using the daemon, install beanstalkd
-sudo apt install beanstalkd
-
-# Clone the latest code from GitHub
+```
+2. Clone the latest code from GitHub
+```
 git clone https://github.com/openalpr/openalpr.git
-
-# Setup the build directory
+```
+3. Setup the build directory
+```
 cd openalpr/src
 mkdir build
 cd build
-
-# setup the compile environment
+```
+4. setup the compile environment
+```
 cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr -DCMAKE_INSTALL_SYSCONFDIR:PATH=/etc ..
-
-# compile the library
+```
+5. compile the library
+```
 make
-
-# Install the binaries/libraries to your local system (prefix is /usr)
+```
+6. Install the binaries/libraries to your local system (prefix is /usr)
+```
 sudo make install
 ```
 ## Test
@@ -43,54 +43,53 @@ alpr -c gb b22c2b504ab94949ea0df2a8789d0727.jpg
 # Compile all dependencies manually
 
 1. Make sure that dependencies and required tools are installed
-  * `sudo apt-get install --assume-yes libpng12-dev libjpeg62-dev libtiff4-dev zlib1g-dev`
-  * `sudo apt-get install --assume-yes build-essential`
-  * `sudo apt-get install --assume-yes autoconf automake libtool`
-  * `sudo apt-get install --assume-yes git-core`
-  * `sudo apt-get install --assume-yes cmake`
-
-2. install opencv (tutorial) 
-  * http://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html
-
-3. download and install leptonica and tesseract-ocr
-  * tesseract-ocr requires leptonica and at least one language package.  
-  * https://github.com/DanBloomberg/leptonica/archive/v1.70.tar.gz
-  * https://github.com/tesseract-ocr/tesseract/archive/3.02.02.tar.gz (Rename to tesseract-ocr-3.02.02.tar.gz)
-  * https://sourceforge.net/projects/tesseract-ocr-alt/files/tesseract-ocr-3.02.eng.tar.gz
-
-  * move the downloaded tarballs to some directory. I will assume that they are located at /usr/local/src/openalpr/. 
- 
+```
+sudo apt-get install -y libpng12-dev libjpeg62-dev libtiff4-dev zlib1g-dev build-essential autoconf automake libtool git-core cmake
+```
+2. [Install opencv](http://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html)
+3. download and install leptonica and tesseract-ocr (tesseract-ocr requires leptonica and at least one language package)## ##   
+```
+cd /usr/local/src/openalpr/
+wget https://github.com/DanBloomberg/leptonica/archive/v1.70.tar.gz
+wget https://github.com/tesseract-ocr/tesseract/archive/3.02.02.tar.gz -O tesseract-ocr-3.02.02.tar.gz
+wget https://sourceforge.net/projects/tesseract-ocr-alt/files/tesseract-ocr-3.02.eng.tar.gz
+```
 4. unpack the tarballs: 
-  * tar xf /usr/local/src/openalpr/tesseract-ocr-3.02.02.tar.gz 
-  * tar xf /usr/local/src/openalpr/tesseract-ocr-3.02.eng.tar.gz
-  * tar xf /usr/local/src/openalpr/leptonica-1.70.tar.gz
- 
+```
+tar xf /usr/local/src/openalpr/tesseract-ocr-3.02.02.tar.gz 
+tar xf /usr/local/src/openalpr/tesseract-ocr-3.02.eng.tar.gz
+tar xf /usr/local/src/openalpr/leptonica-1.70.tar.gz
+```
 5. compile leptonica:
-  * cd  /usr/local/src/openalpr/leptonica-1.70/
-  * ./configure --prefix=/usr/local
-  * make
-  * make install
- 
+```
+cd  /usr/local/src/openalpr/leptonica-1.70/
+./configure --prefix=/usr/local
+make
+make install
+```
 6. compile tesseract:
-  * cd /usr/local/src/openalpr/tesseract-ocr/
-  * ./autogen.sh
-  * ./configure
-  * make
-  * sudo make install
-  * sudo ldconfig
-
-7. clone the openalpr repo to /usr/local/src/openalpr/ directory
-  * cd /usr/local/src/openalpr/
-  * git clone https://github.com/openalpr/openalpr.git
-
+```
+cd /usr/local/src/openalpr/tesseract-ocr/
+./autogen.sh
+./configure
+make
+sudo make install
+sudo ldconfig
+```
+7. clone the openalpr repo to '/usr/local/src/openalpr/' directory
+```
+cd /usr/local/src/openalpr/
+git clone https://github.com/openalpr/openalpr.git
+```
 8. update CMakeLists.txt compile openalpr
-  * cd /usr/local/src/openalpr/openalpr/
-  * gedit CMakeLists.txt &
-    * SET(OpenCV_DIR "/usr/local/lib")
-    * SET(Tesseract_DIR "/usr/local/src/openalpr/tesseract-ocr")
-  * cmake ./
-  * make
-
+```
+cd /usr/local/src/openalpr/openalpr/
+gedit CMakeLists.txt &
+    SET(OpenCV_DIR "/usr/local/lib")
+    SET(Tesseract_DIR "/usr/local/src/openalpr/tesseract-ocr")
+cmake ./
+make
+```
 Note: For Tesseract 3.03 the source files can be downloaded from the main svn branch or https://drive.google.com/folderview?id=0B7l10Bj_LprhQnpSRkpGMGV2eE0&usp=sharing#list. 
 
 
