@@ -16,4 +16,4 @@
 
 ## Contributions
 
-Improvements to the OpenALPR library are always welcome. Please review the [OpenALPR design description (https://github.com/openalpr/openalpr/wiki/OpenALPR-Design) and get started.
+Improvements to the OpenALPR library are always welcome. Please review the [OpenALPR design description](https://github.com/openalpr/openalpr/wiki/OpenALPR-Design) and get started.
