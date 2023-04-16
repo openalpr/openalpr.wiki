@@ -12,3 +12,4 @@
 
 ## Using OpenALPR Utilities
   * [Camera Calibration](https://github.com/openalpr/openalpr/wiki/Camera-Calibration)
+  * [Pattern Matching](https://github.com/openalpr/openalpr/wiki/Pattern-Matching)
