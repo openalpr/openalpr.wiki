@@ -25,6 +25,8 @@ make
 ```
 sudo make install
 ```
+You should now have the executables `alpr` in the build folder as well as `openalpr-utils-benchmark`, `openalpr-utils-binarizefontsheet`, `openalpr-utils-sortstate`, `openalpr-utils-calibrate`, `openalpr-utils-tagplates`, `openalpr-utils-classifychars`, `openalpr-utils-benchmark`, and `openalpr-utils-prepcharsfortraining` in build/misc_utilities
+
 ## Test
 ```
 # US Plate
