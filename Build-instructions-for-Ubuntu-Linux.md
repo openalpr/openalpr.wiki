@@ -42,7 +42,7 @@ wget https://images.cdn.circlesix.co/image/1/640/0/uploads/posts/2021/07/b22c2b5
 alpr -c gb b22c2b504ab94949ea0df2a8789d0727.jpg
 ```
 
-# Compile all dependencies manually
+# Or compile all dependencies manually
 
 1. Make sure that dependencies and required tools are installed
 ```
