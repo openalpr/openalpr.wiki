@@ -3,6 +3,10 @@
 ```
 sudo apt install -y libopencv-dev libtesseract-dev git cmake build-essential libleptonica-dev liblog4cplus-dev libcurl3-dev
 ```
+1.1. Install beanstalkd to use `alprd` (to use as daemon for video stream etc.)
+```
+sudo apt install beanstalkd
+```
 2. Clone the latest code from GitHub
 ```
 git clone https://github.com/openalpr/openalpr.git
