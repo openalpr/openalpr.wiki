@@ -57,7 +57,7 @@ sudo apt-get install -y libpng12-dev libjpeg62-dev libtiff4-dev zlib1g-dev build
 ```
 cd /usr/local/src/openalpr/
 wget https://github.com/DanBloomberg/leptonica/archive/v1.70.tar.gz
-wget https://github.com/tesseract-ocr/tesseract/archive/3.02.02.tar.gz -O tesseract-ocr-3.02.02.tar.gz
+wget https://github.com/tesseract-ocr/tesseract/archive/refs/tags/3.02.02.tar.gz -O tesseract-ocr-3.02.02.tar.gz
 wget https://sourceforge.net/projects/tesseract-ocr-alt/files/tesseract-ocr-3.02.eng.tar.gz
 ```
 4. unpack the tarballs: 
