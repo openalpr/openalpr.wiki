@@ -62,9 +62,9 @@ wget https://sourceforge.net/projects/tesseract-ocr-alt/files/tesseract-ocr-3.02
 ```
 4. unpack the tarballs: 
 ```
-tar xf /usr/local/src/openalpr/tesseract-ocr-3.02.02.tar.gz 
-tar xf /usr/local/src/openalpr/tesseract-ocr-3.02.eng.tar.gz
-tar xf /usr/local/src/openalpr/leptonica-1.70.tar.gz
+tar xf tesseract-ocr-3.02.02.tar.gz 
+tar xf tesseract-ocr-3.02.eng.tar.gz
+tar xf leptonica-1.70.tar.gz
 ```
 5. compile leptonica:
 ```
