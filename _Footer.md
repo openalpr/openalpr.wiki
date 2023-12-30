@@ -1,1 +1,0 @@
-OpenALPR: Automatic License Plate Recognition library
