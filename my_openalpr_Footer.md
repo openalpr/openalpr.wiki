@@ -1,1 +1,1 @@
-输出windows 编译版dddd
+Build instructions available at: https://github.com/openalpr/openalpr/wiki/Build-instructions-for-Ubuntu-Linux
